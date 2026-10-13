@@ -1,7 +1,7 @@
 {
   "app": "justview",
-  "version": "0.1.44",
-  "generatedAt": 1788525414,
+  "version": "0.1.49",
+  "generatedAt": 1791884893,
   "rows": [
     { "mode": "Normal", "group": "Playback", "key": "Esc", "action": "Quit" },
     { "mode": "Normal", "group": "Playback", "key": "Shift+Space", "action": "Exit Quick Look" },
@@ -133,6 +133,7 @@
     { "mode": "Color Grading (common)", "group": "Grade", "key": "Esc", "action": "Exit grade mode" },
     { "mode": "Color Grading (common)", "group": "Grade", "key": "Tab", "action": "Cycle input mode" },
     { "mode": "Color Grading (common)", "group": "Grade", "key": "`", "action": "Toggle bypass" },
+    { "mode": "Color Grading (common)", "group": "Grade", "key": "z", "action": "Sniper: fine input (x0.1)" },
     { "mode": "Color Grading (common)", "group": "Grade", "key": "m", "action": "Linear/display" },
     { "mode": "Color Grading (common)", "group": "Grade", "key": "Shift+M", "action": "Grain log mode" },
     { "mode": "Color Grading (common)", "group": "Grade", "key": "Space", "action": "Play/Pause" },
