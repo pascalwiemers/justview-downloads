@@ -1,7 +1,7 @@
 {
   "app": "justview",
-  "version": "0.2.0",
-  "generatedAt": 1796512104,
+  "version": "0.2.1",
+  "generatedAt": 1796575934,
   "rows": [
     { "mode": "Normal", "group": "Playback", "key": "Esc", "action": "Quit" },
     { "mode": "Normal", "group": "Playback", "key": "Shift+Space", "action": "Exit Quick Look" },
@@ -453,7 +453,7 @@
     { "mode": "Cryptomatte", "group": "Cryptomatte", "key": "Esc", "action": "Exit Cryptomatte mode" },
     { "mode": "Cryptomatte", "group": "Cryptomatte", "key": "Tab", "action": "Next Cryptomatte layer" },
     { "mode": "Cryptomatte", "group": "Cryptomatte", "key": "Shift+Tab", "action": "Previous Cryptomatte layer" },
-    { "mode": "Cryptomatte", "group": "Cryptomatte", "key": "m", "action": "Cycle preview: overlay / matte / ID map" },
+    { "mode": "Cryptomatte", "group": "Cryptomatte", "key": "m", "action": "Cycle preview: overlay / matte / ID map / background" },
     { "mode": "Cryptomatte", "group": "Cryptomatte", "key": "i", "action": "Invert matte selection" },
     { "mode": "Cryptomatte", "group": "Cryptomatte", "key": "c", "action": "Clear Cryptomatte selection" },
     { "mode": "Cryptomatte", "group": "Cryptomatte", "key": "LMB", "action": "Toggle object under cursor" },
@@ -465,6 +465,9 @@
     { "mode": "Cryptomatte", "group": "Display", "key": "q", "action": "Exposure -1" },
     { "mode": "Cryptomatte", "group": "Display", "key": "e", "action": "Exposure +1" },
     { "mode": "Cryptomatte", "group": "Display", "key": "w", "action": "Reset exposure" },
+    { "mode": "Cryptomatte", "group": "Display", "key": "b", "action": "Cycle background" },
+    { "mode": "Cryptomatte", "group": "Display", "key": "Alt+Shift+B", "action": "Custom background color" },
+    { "mode": "Cryptomatte", "group": "Display", "key": "Ctrl/Cmd+b", "action": "Custom background color" },
     { "mode": "Cryptomatte", "group": "Playback", "key": "Left", "action": "Step frame" },
     { "mode": "Cryptomatte", "group": "Export", "key": "Ctrl/Cmd+c", "action": "Copy the Cryptomatte view" },
     { "mode": "Cryptomatte", "group": "Export", "key": "Ctrl/Cmd+s", "action": "Save/export dialog" },
