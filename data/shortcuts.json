@@ -1,7 +1,7 @@
 {
   "app": "justview",
-  "version": "0.2.3",
-  "generatedAt": 1796674750,
+  "version": "0.2.4",
+  "generatedAt": 1796679688,
   "rows": [
     { "mode": "Normal", "group": "Playback", "key": "Esc", "action": "Quit" },
     { "mode": "Normal", "group": "Playback", "key": "Shift+Space", "action": "Exit Quick Look / Return to Project Board" },
@@ -547,6 +547,8 @@
     { "mode": "Project Board", "group": "Versions", "key": "v", "action": "Fan out / close versions overlay (v / Alt+Click)" },
     { "mode": "Project Board", "group": "Organize", "key": "n", "action": "Add sticky note" },
     { "mode": "Project Board", "group": "Organize", "key": "g", "action": "Group selection into a section" },
+    { "mode": "Project Board", "group": "Organize", "key": "t", "action": "Visual breakdown by date (t / Shift+D)" },
+    { "mode": "Project Board", "group": "Organize", "key": "Shift+G", "action": "Cycle group mode (Type / Folder / Date / Flat)" },
     { "mode": "Project Board", "group": "Organize", "key": "a", "action": "Arrange as grid" },
     { "mode": "Project Board", "group": "Organize", "key": "Shift+A", "action": "Arrange as row" },
     { "mode": "Project Board", "group": "Organize", "key": "Shift+L", "action": "Lock / unlock selected cards (Shift+L / Ctrl+L)" },
@@ -626,6 +628,10 @@
     { "mode": "Metadata Browser", "group": "Metadata", "key": "Shift+K", "action": "Scroll up" },
     { "mode": "Metadata Browser", "group": "Metadata", "key": "Left", "action": "Previous frame" },
     { "mode": "Metadata Browser", "group": "Metadata", "key": "Right", "action": "Next frame" },
+    { "mode": "Metadata Browser", "group": "Metadata", "key": "e", "action": "Expand / collapse Karma render report" },
+    { "mode": "Metadata Browser", "group": "Metadata", "key": "Tab", "action": "Next Karma info tab" },
+    { "mode": "Metadata Browser", "group": "Metadata", "key": "Shift+Tab", "action": "Previous Karma info tab" },
+    { "mode": "Metadata Browser", "group": "Metadata", "key": "1", "action": "Karma tab 1-9, 0" },
     { "mode": "Metadata Browser", "group": "Metadata", "key": "Scroll", "action": "Scroll" },
     { "mode": "Metadata Browser", "group": "Other", "key": "Ctrl/Cmd+Shift+P", "action": "Command palette" }
   ]
