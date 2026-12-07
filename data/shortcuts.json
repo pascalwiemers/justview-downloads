@@ -1,7 +1,7 @@
 {
   "app": "justview",
-  "version": "0.2.2",
-  "generatedAt": 1796664945,
+  "version": "0.2.3",
+  "generatedAt": 1796674750,
   "rows": [
     { "mode": "Normal", "group": "Playback", "key": "Esc", "action": "Quit" },
     { "mode": "Normal", "group": "Playback", "key": "Shift+Space", "action": "Exit Quick Look / Return to Project Board" },
@@ -624,6 +624,8 @@
     { "mode": "Metadata Browser", "group": "Metadata", "key": "Shift+U", "action": "Full metadata" },
     { "mode": "Metadata Browser", "group": "Metadata", "key": "Shift+J", "action": "Scroll down" },
     { "mode": "Metadata Browser", "group": "Metadata", "key": "Shift+K", "action": "Scroll up" },
+    { "mode": "Metadata Browser", "group": "Metadata", "key": "Left", "action": "Previous frame" },
+    { "mode": "Metadata Browser", "group": "Metadata", "key": "Right", "action": "Next frame" },
     { "mode": "Metadata Browser", "group": "Metadata", "key": "Scroll", "action": "Scroll" },
     { "mode": "Metadata Browser", "group": "Other", "key": "Ctrl/Cmd+Shift+P", "action": "Command palette" }
   ]
